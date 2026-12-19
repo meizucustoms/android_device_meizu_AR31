@@ -15,12 +15,8 @@ PRODUCT_BRAND := Meizu
 PRODUCT_MODEL := Zero
 PRODUCT_MANUFACTURER := Meizu
 
-PRODUCT_SYSTEM_NAME := meizu_zero_CN
-
-BUILD_FINGERPRINT := "Meizu/meizu_zero_CN/zero:8.1.0/OPM1.171019.026/1560414442:user/test-keys"
-
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="meizu_zero_CN-user 8.1.0 OPM1.171019.026 1560414442:user test-keys" \
-    TARGET_PRODUCT="AR31"
+    BuildDesc="meizu_zero_CN-user 8.1.0 OPM1.171019.026 1560414442:user test-keys" \
+    BuildFingerprint=Meizu/meizu_zero_CN/zero:8.1.0/OPM1.171019.026/1560414442:user/test-keys
 
 PRODUCT_GMS_CLIENTID_BASE := android-meizu

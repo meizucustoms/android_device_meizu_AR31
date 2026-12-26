@@ -1,5 +1,16 @@
 # Device proprietary files - from Meizu/meizu_zero_CN/zero:8.1.0/OPM1.171019.026/1560414442:user/test-keys
 
+# IFAA
+vendor/firmware/mzifaa.b00
+vendor/firmware/mzifaa.b01
+vendor/firmware/mzifaa.b02
+vendor/firmware/mzifaa.b03
+vendor/firmware/mzifaa.b04
+vendor/firmware/mzifaa.b05
+vendor/firmware/mzifaa.b06
+vendor/firmware/mzifaa.b07
+vendor/firmware/mzifaa.mdt
+
 # Sensors
 vendor/etc/sensors/config/config_list.txt
 vendor/etc/sensors/config/sdm845_ak991x_0.json

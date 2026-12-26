@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Microns per pixel (73x146 mm panel at 1080x2160), sizes the UDFPS icon -->
+    <item name="pixel_pitch" format="float" type="dimen">67.59</item>
+</resources>

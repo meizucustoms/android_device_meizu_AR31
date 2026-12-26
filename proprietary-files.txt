@@ -1,1 +1,8 @@
 # Device proprietary files - from Meizu/meizu_zero_CN/zero:8.1.0/OPM1.171019.026/1560414442:user/test-keys
+
+# Sensors
+vendor/etc/sensors/config/config_list.txt
+vendor/etc/sensors/config/sdm845_ak991x_0.json
+vendor/etc/sensors/config/sdm845_icm206xx_0.json
+vendor/etc/sensors/config/sdm845_stk3x3x_0.json
+vendor/etc/sensors/config/stk3x3x_0.json

@@ -12,6 +12,13 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     WifiOverlayAR31
 
+# eSIM
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.telephony.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.euicc.xml
+
+PRODUCT_PACKAGES += \
+    OpenEUICC
+
 # Inherit from the proprietary version
 $(call inherit-product, vendor/meizu/AR31/AR31-vendor.mk)
 

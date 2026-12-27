@@ -40,6 +40,11 @@ vendor/etc/sensors/config/sdm845_icm206xx_0.json
 vendor/etc/sensors/config/sdm845_stk3x3x_0.json
 vendor/etc/sensors/config/stk3x3x_0.json
 
+# Thermal
+vendor/etc/thermal.high.conf
+vendor/etc/thermal.low.conf
+vendor/etc/thermal.mid.conf
+
 # Vibration firmware (dw7914)
 vendor/firmware/dw_165hz.bin
 vendor/firmware/dw_166hz.bin

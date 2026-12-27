@@ -3,13 +3,14 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-// Recovery UI with a Wi-Fi menu and an on-screen keyboard.
+// Recovery UI with a Wi-Fi menu, a terminal and an on-screen keyboard.
 cc_library_static {
     name: "librecovery_ui_extras",
     recovery_available: true,
     srcs: [
         "device.cpp",
         "keyboard_ui.cpp",
+        "terminal.cpp",
         "wifi_menu.cpp",
     ],
     cflags: [

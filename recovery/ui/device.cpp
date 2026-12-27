@@ -15,13 +15,15 @@
 #include <recovery_ui/device.h>
 
 #include "keyboard_ui.h"
+#include "terminal.h"
 #include "wifi_menu.h"
 
 namespace {
 
-constexpr const char* kWifiItem = "Wi-Fi";
+// Entries added at top of advanced menu
+enum ExtraItem : size_t { kWifi, kTerminal, kExtraItems };
+const std::vector<std::string> kExtraLabels = {"Wi-Fi", "Terminal"};
 
-// Adds a Wi-Fi entry at the top of advanced menu
 class ExtrasDevice : public Device {
   public:
     explicit ExtrasDevice(KeyboardRecoveryUI* ui) : Device(ui), ui_(ui) {}
@@ -44,18 +46,24 @@ class ExtrasDevice : public Device {
     const std::vector<std::string>& GetMenuItems() override {
         items_ = Device::GetMenuItems();
         if (IsAdvancedMenu()) {
-            items_.insert(items_.begin(), kWifiItem);
+            items_.insert(items_.begin(), kExtraLabels.begin(), kExtraLabels.end());
         }
         return items_;
     }
 
     BuiltinAction InvokeMenuItem(size_t menu_position) override {
         if (IsAdvancedMenu()) {
-            if (menu_position == 0) {
-                RunWifiMenu(this, ui_);
-                return NO_ACTION;
+            switch (menu_position) {
+                case kWifi:
+                    RunWifiMenu(this, ui_);
+                    return NO_ACTION;
+                case kTerminal:
+                    RunTerminal(ui_);
+                    return NO_ACTION;
+                default:
+                    menu_position -= kExtraItems;
+                    break;
             }
-            menu_position--;
         }
         return Device::InvokeMenuItem(menu_position);
     }

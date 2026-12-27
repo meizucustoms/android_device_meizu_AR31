@@ -1,5 +1,27 @@
 # Device proprietary files - from Meizu/meizu_zero_CN/zero:8.1.0/OPM1.171019.026/1560414442:user/test-keys
 
+# Audio
+vendor/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Codec_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_General_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Global_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Handset_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Headset_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Speaker_cal.acdb
+
+# Audio firmware
+vendor/firmware/cs35l41-dsp1-diag.wmfw
+vendor/firmware/cs35l41-dsp1-rcv-dt-handfree.bin
+vendor/firmware/cs35l41-dsp1-rcv-dt-music.bin
+vendor/firmware/cs35l41-dsp1-spk-dt-handfree.bin
+vendor/firmware/cs35l41-dsp1-spk-dt-music.bin
+vendor/firmware/cs35l41-dsp1-spk-prot-left.bin
+vendor/firmware/cs35l41-dsp1-spk-prot-left.wmfw
+vendor/firmware/cs35l41-dsp1-spk-prot-right.bin
+vendor/firmware/cs35l41-dsp1-spk-prot-right.wmfw
+vendor/firmware/debussy.bin
+
 # IFAA
 vendor/firmware/mzifaa.b00
 vendor/firmware/mzifaa.b01

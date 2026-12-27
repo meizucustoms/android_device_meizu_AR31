@@ -23,6 +23,17 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     OpenEUICC
 
+# Recovery
+PRODUCT_PACKAGES += \
+    recovery_dhcpc \
+    recovery_wifi_libs \
+    recovery_wpa_supplicant
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/recovery/wifi/init.recovery.wifi.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/init.recovery.wifi.rc \
+    $(LOCAL_PATH)/recovery/wifi/init.recovery.wifi.sh:$(TARGET_COPY_OUT_RECOVERY)/root/system/bin/init.recovery.wifi.sh \
+    device/meizu/sdm845-common/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini
+
 # Inherit from the proprietary version
 $(call inherit-product, vendor/meizu/AR31/AR31-vendor.mk)
 

@@ -1,0 +1,55 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "recovery_dhcpc",
+    srcs: ["recovery_dhcpc.cpp"],
+    shared_libs: ["libbase"],
+    recovery: true,
+}
+
+// wpa_supplicant without AIDL service and keystore
+cc_binary {
+    name: "recovery_wpa_supplicant",
+    stem: "wpa_supplicant",
+    recovery: true,
+    defaults: ["wpa_supplicant_no_aidl_cflags_default"],
+    // There is no logd in recovery, log to stdout or a file instead
+    cflags: [
+        "-UCONFIG_ANDROID_LOG",
+        "-DCONFIG_DEBUG_FILE",
+    ],
+    srcs: [
+        ":wpa_supplicant_srcs",
+        "recovery_wpa_stubs.c",
+    ],
+    include_dirs: [
+        "external/libnl/include",
+        "external/wpa_supplicant_8/src",
+        "external/wpa_supplicant_8/src/common",
+        "external/wpa_supplicant_8/src/drivers",
+        "external/wpa_supplicant_8/src/eap_common",
+        "external/wpa_supplicant_8/src/eap_peer",
+        "external/wpa_supplicant_8/src/eap_server",
+        "external/wpa_supplicant_8/src/eapol_supp",
+        "external/wpa_supplicant_8/src/l2_packet",
+        "external/wpa_supplicant_8/src/pasn",
+        "external/wpa_supplicant_8/src/radius",
+        "external/wpa_supplicant_8/src/rsn_supp",
+        "external/wpa_supplicant_8/src/tls",
+        "external/wpa_supplicant_8/src/utils",
+        "external/wpa_supplicant_8/src/wps",
+        "external/wpa_supplicant_8/wpa_supplicant",
+        "system/security/keystore/include",
+    ],
+    shared_libs: [
+        "libc",
+        "libcrypto",
+        "libcutils",
+        "liblog",
+        "libnl",
+        "libssl",
+    ],
+}

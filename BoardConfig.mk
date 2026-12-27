@@ -19,5 +19,11 @@ TARGET_KERNEL_CONFIG += vendor/meizu/AR31.config
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
+# Recovery
+TARGET_RECOVERY_UI_LIB := librecovery_ui_extras
+
+# SEPolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
 # Inherit from the proprietary version
 include vendor/meizu/AR31/BoardConfigVendor.mk

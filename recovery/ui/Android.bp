@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Recovery UI with a Wi-Fi menu and an on-screen keyboard.
+cc_library_static {
+    name: "librecovery_ui_extras",
+    recovery_available: true,
+    srcs: [
+        "device.cpp",
+        "keyboard_ui.cpp",
+        "wifi_menu.cpp",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+    header_libs: ["libcutils_headers"],
+    shared_libs: [
+        "libbase",
+        "libminui",
+        "librecovery_ui",
+    ],
+}

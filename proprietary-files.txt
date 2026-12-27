@@ -52,3 +52,13 @@ vendor/firmware/dw_172hz.bin
 vendor/firmware/dw_173hz.bin
 vendor/firmware/dw_174hz.bin
 vendor/firmware/dw_175hz.bin
+
+# WLAN in recovery
+vendor/firmware/ipa_fws.b00:recovery/root/system/etc/firmware/ipa_fws.b00
+vendor/firmware/ipa_fws.b01:recovery/root/system/etc/firmware/ipa_fws.b01
+vendor/firmware/ipa_fws.b02:recovery/root/system/etc/firmware/ipa_fws.b02
+vendor/firmware/ipa_fws.b03:recovery/root/system/etc/firmware/ipa_fws.b03
+vendor/firmware/ipa_fws.b04:recovery/root/system/etc/firmware/ipa_fws.b04
+vendor/firmware/ipa_fws.elf:recovery/root/system/etc/firmware/ipa_fws.elf
+vendor/firmware/ipa_fws.mdt:recovery/root/system/etc/firmware/ipa_fws.mdt
+vendor/etc/sec_config:recovery/root/system/etc/sec_config
